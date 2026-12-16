@@ -3,7 +3,7 @@
 A clean, responsive real estate landing page built for the fictional Maison Hearth Realty brand. Designed around high-trust editorial presentation, clear property and neighborhood highlights, fast mobile performance, and accessible inquiry interactions.
 
 ## Live Demo
-[View Live Site](https://nexorawebsitecreation-gif.github.io/your-real-estate-repo/)
+[View Live Site](https://nexorawebsitecreation-gif.github.io/maison-hearth-realty/)
 
 ## Features
 - **Editorial Visual Design:** Refined layout, typography (`Playfair Display` and `Inter`), and color palette with responsive styling and `prefers-reduced-motion` accessibility support.
@@ -21,3 +21,4 @@ Open `index.html` directly in a browser, or start a local static server from the
 
 ```bash
 python3 -m http.server 8080
+```
